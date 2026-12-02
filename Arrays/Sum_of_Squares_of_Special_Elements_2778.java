@@ -1,5 +1,10 @@
 package DSA.Arrays;
 
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+
 public class Sum_of_Squares_of_Special_Elements_2778 {
     public  static  int sumOfSquares(int[] nums) {
 
@@ -17,6 +22,16 @@ public class Sum_of_Squares_of_Special_Elements_2778 {
     public static void main(String[] args){
         int arr[]={1,2,3,4};
 //        int arr[]={2,7,1,19,18,3};
-        System.out.println(sumOfSquares(arr));
+//        System.out.println(sumOfSquares(arr));
+        ArrayList<Integer>integers= new ArrayList<>();
+        integers.add(90);
+        integers.add(9);
+        integers.add(90);
+        Iterator<Integer> iterable=integers.iterator();
+        while (iterable.hasNext()){
+            System.out.println(iterable.next());
+        }
+
+
     }
 }
