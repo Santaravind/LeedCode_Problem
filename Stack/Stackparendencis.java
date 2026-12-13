@@ -1,0 +1,27 @@
+package DSA.Stack;
+
+import java.util.Stack;
+
+public class Stackparendencis {
+    public static boolean isValid(String s) {
+        Stack<Character> stack=new Stack<>();
+
+        for(char x : s.toCharArray()){
+            if(x=='('){
+                stack.push(')');
+            }else if(x=='{'){
+                stack.push('}');
+            }else if(x=='['){
+                stack.push(']');
+            }else if (stack.isEmpty()||stack.pop()!=x){
+               return false;
+            }
+        }
+        return stack.isEmpty();
+    }
+public static void main(String args[]){
+   String s = "(]";
+
+    System.out.println(isValid(s));
+   }
+}
